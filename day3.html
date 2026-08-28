@@ -1,0 +1,57 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College ID Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="id-card">
+
+    <div class="header">
+        <h2>DR. AMBEDKAR GOVT. ARTS COLLEGE</h2>
+        <p>Vyasarpadi, Chennai - 39</p>
+        <p>Ph : 044-25520151</p>
+        <h3>2024 - 2027</h3>
+    </div>
+
+    <div class="photo-box">
+        <img id="studentPhoto"
+             src="file:///E:/AK/pngwing.com%20(6).png"
+             alt="Student Photo">
+    </div>
+
+    <div class="details">
+        <p><strong>NAME :</strong> AKASH R</p>
+        <p><strong>Roll No :</strong> 2413031058052</p>
+        <p><strong>Dept :</strong> B.SC COMPUTER SCIENCE (SHIFT 2)</p>
+    </div>
+
+    <button onclick="nextImage()">Next</button>
+
+    <div class="footer">
+        <span>Principal</span>
+    </div>
+
+</div>
+
+<script>
+    const images = [
+        "file:///E:/AK/pngwing.com%20(6).png",
+        "file:///E:/AK/pngwing.com%20(8).png",
+        "file:///E:/AK/pngwing.com%20(9).png"
+    ];
+
+    let current = 0;
+
+    function nextImage() {
+        current = (current + 1) % images.length;
+
+        document.getElementById("studentPhoto").src = images[current];
+    }
+</script>
+
+</body>
+</html>
